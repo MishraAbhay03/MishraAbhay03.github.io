@@ -122,11 +122,23 @@
             display: flex;
             align-items: center;
             gap: 1rem;
-            padding: 1rem;
+            padding: 1rem 1.25rem;
             border-radius: 0.75rem;
             background: rgba(30, 41, 59, 0.5);
             transition: all 0.3s ease;
             text-decoration: none;
+            overflow: hidden;
+        }
+        .contact-link:hover {
+            background: rgba(30, 41, 59, 0.8);
+        }
+        .contact-link:hover .contact-icon {
+            background: rgba(99, 102, 241, 0.3);
+        }
+        .contact-link .truncate {
+            overflow: hidden;
+            text-overflow: ellipsis;
+            white-space: nowrap;
         }
         .contact-link:hover {
             background: rgba(30, 41, 59, 0.8);
@@ -991,48 +1003,46 @@
 
             <div class="grid lg:grid-cols-2 gap-8">
                 <!-- Contact Info -->
-                <div class="glass rounded-2xl p-8 md:p-12 reveal">
-                    <div class="grid sm:grid-cols-2 gap-6 mb-6">
+                <div class="glass rounded-2xl p-6 md:p-8 reveal">
+                    <div class="space-y-4">
                         <a href="mailto:mishra03abhaykumar@gmail.com" class="contact-link">
-                            <div class="contact-icon bg-accent/20">
+                            <div class="contact-icon bg-accent/20 shrink-0">
                                 <i class="fas fa-envelope text-accent text-lg"></i>
                             </div>
-                            <div>
+                            <div class="min-w-0">
                                 <div class="text-sm text-slate-500">Email</div>
-                                <div class="text-white font-medium text-sm">mishra03abhaykumar@gmail.com</div>
+                                <div class="text-white font-medium text-sm truncate">mishra03abhaykumar@gmail.com</div>
                             </div>
                         </a>
                         <a href="tel:+918291060581" class="contact-link">
-                            <div class="contact-icon bg-purple-500/20">
+                            <div class="contact-icon bg-purple-500/20 shrink-0">
                                 <i class="fas fa-phone text-purple-400 text-lg"></i>
                             </div>
-                            <div>
+                            <div class="min-w-0">
                                 <div class="text-sm text-slate-500">Phone</div>
                                 <div class="text-white font-medium">+91 82910 60581</div>
                             </div>
                         </a>
-                    </div>
-                    <div class="grid sm:grid-cols-2 gap-6 mb-6">
                         <a href="https://github.com/MishraAbhay03" target="_blank" rel="noopener" class="contact-link">
-                            <div class="contact-icon bg-slate-700/50">
+                            <div class="contact-icon bg-slate-700/50 shrink-0">
                                 <i class="fab fa-github text-white text-lg"></i>
                             </div>
-                            <div>
+                            <div class="min-w-0">
                                 <div class="text-sm text-slate-500">GitHub</div>
                                 <div class="text-white font-medium">@MishraAbhay03</div>
                             </div>
                         </a>
                         <a href="https://www.linkedin.com/in/abhaykumar-mishra-791a38300/" target="_blank" rel="noopener" class="contact-link">
-                            <div class="contact-icon bg-blue-600/20">
+                            <div class="contact-icon bg-blue-600/20 shrink-0">
                                 <i class="fab fa-linkedin text-blue-400 text-lg"></i>
                             </div>
-                            <div>
+                            <div class="min-w-0">
                                 <div class="text-sm text-slate-500">LinkedIn</div>
                                 <div class="text-white font-medium">Abhaykumar Mishra</div>
                             </div>
                         </a>
                     </div>
-                    <div class="text-center pt-6 border-t border-slate-700">
+                    <div class="text-center pt-6 mt-6 border-t border-slate-700">
                         <p class="text-slate-500 mb-4">Kalyan, Mumbai, India</p>
                         <div class="flex justify-center gap-4">
                             <a href="https://github.com/MishraAbhay03" target="_blank" rel="noopener" class="social-icon">
